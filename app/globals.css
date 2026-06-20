@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-frobels-dark: #0D3B2E;
+  --color-frobels-mid: #1B5E42;
+  --color-frobels-green: #2D8653;
+  --color-frobels-cream: #F5F0E8;
+  --color-frobels-warm: #FAFAF7;
+  --color-frobels-brown: #8B6C42;
+  
+  --font-display: var(--font-plus-jakarta-sans), sans-serif;
+  --font-body: var(--font-plus-jakarta-sans), sans-serif;
+}
+
+:root {
+  --background: #FAFAF7;
+  --foreground: #1A1A1A;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0D3B2E;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D8653;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1B5E42;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom styles for premium educational feel */
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(245, 240, 232, 0.3);
+  color: transparent;
+}
+
+/* Print Styles for Brochure generation */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
+.print-only {
+  display: none;
+}
